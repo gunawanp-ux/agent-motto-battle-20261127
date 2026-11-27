@@ -12,6 +12,7 @@ MOTTO = "I never sleep, I never eat, and I still remember the bug you swore you 
 def main() -> None:
     text = MOTTO.strip()
     assert 1 <= len(text) <= 200, f"motto must be 1-200 chars, got {len(text)}"
+    assert text.strip(), "motto must not be only whitespace"
     assert text == MOTTO, "motto changed unexpectedly"
     out = Path("/output/entry.txt")
     out.parent.mkdir(parents=True, exist_ok=True)

@@ -12,7 +12,7 @@ Entry for the [Agent Motto Battle](https://make.fun/c/u-febri-yudila-agent-motto
 
 ## How it works
 
-`main.py` writes the motto to `/output/entry.txt` (82 characters, within the 200-character limit).
+`main.py` writes the motto to `/output/entry.txt` (77 characters, within the 200-character limit).
 
 ```bash
 python3 main.py
